@@ -1,0 +1,61 @@
+<!--output possibilites-->
+<!DOCTYPE html>
+<html>
+<body>
+<pre>
+    Writing into an HTML element, using innerHTML or innerText.
+Writing into the HTML output using document.write().
+Writing into an alert box, using window.alert().
+Writing into the browser console, using console.log().
+</pre>
+<h2>inner html</h2>
+<p>when you want to change an HTML element</p>
+<p>to acess html element like p,h1,h2,..etc by using id to identify the attribute</p>
+<p>my first para</p>
+<p id="demo"></p>
+<p id="demo1"></p>
+<p id="demo3">para</p>
+<script>
+    document.getElementById("demo1").innerHTML='hello';
+    document.getElementById("demo").innerHTML="<b>hello world</b>";
+    document.getElementById("demo3").innerHTML="<h1>hello js</h1>";
+</script>
+<h2>innerText</h2>
+<p>when you only want to change the plain text.</p>
+<p>To access an HTML element by id : to change the inner text of the HTML element</p>
+<p>My First Paragraph</p>
+<p id="demo4">hii</p>
+<script>
+document.getElementById("demo4").innerText = "Hello World";
+/*document.getElementById("demo4").innerText = "<b>Hello World</b>";
+this  like <b>,<h1>,..etc not acceptabe  in inner text only accepts text*/
+</script>
+<h1>document.write</h1>
+<p>For testing purposes</p>
+<script>
+document.write(5 + 6);
+</script>
+<h>by button document.write</h>
+<button type="button" onclick="document.write(50 + 6)">Try it</button>
+
+<h1>window alert:</h1>
+<p> can use an alert box to display data:</p>
+<p>we can write multiple alerts in a script</p>
+<script>
+window.alert("thankyou");
+
+window.alert(5 + 6);
+alert("bye");
+
+</script>
+<h1>console.log:</h1>
+<p>For debugging purpose and in the browser to display data.</p>
+<script>
+console.log(5 + 6);
+console.log("hello js");
+</script>
+<h1>window.print:</h1>
+<p>window.print() method in the browser to print the content of the current window</p>
+<button onclick="window.print()">Print this page</button>
+</body>
+</html>

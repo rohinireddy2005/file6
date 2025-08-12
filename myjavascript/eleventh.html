@@ -1,0 +1,28 @@
+<!--events-->
+<!DOCTYPE html>
+<html>
+    <body>
+       <h4>HTML events are "things" that happen to HTML elements.</h4> 
+<pre>HTML events:
+
+An HTML web page has finished loading
+An HTML input field was changed
+An HTML button was clicked</pre>
+<h2>The onclick Attribute</h2>
+
+<button onclick="document.getElementById('demo').innerHTML=Date()">The time is?</button>
+
+<p id="demo"></p>
+<button onclick="this.innerHTML=Date()">The time is?</button>
+
+<button onclick="displayDate()">The time is?</button>
+<script>
+function displayDate() {
+  document.getElementById("demo1").innerHTML = Date();
+}
+</script>
+
+<p id="demo1"></p>
+<!--learn some other events by dom events-->
+   </body>
+</html>

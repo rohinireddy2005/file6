@@ -1,0 +1,28 @@
+reaxt js:
+it is libarary or framework for frontend maintained by facebook.
+
+it is single page application->load only once->due to this 
+traffic to servver decreses and usage of internet decreses
+
+BAsics:
+1)components->part of pages 
+ a page can have many components 3 0r 5...etc
+this components should be reusable
+eg:abc->has components
+xyz->cann use same abc componenys that means we created components ggood 
+we can create a text or image as component but it should be reusable
+note:when we update component during design of components which component is updated makes updates in unwanted components and that type of component dont get neede dto rerender
+ 
+two types:
+class based:uses js clases->state is in built directly created:rcc
+function based:uses function->state not inbuilt->so uses hook to manipultae js:rfc(using extensions like es7)
+
+
+2)props:
+snding data to components from outside->used for reusablity
+cart having abc,caet having xyz both sended from outside
+3)state:
+when data is created inside componnet manaipulated and showed ->used for spa
+it is not related to application only related ro component
+eg:adding pen pencuil based on that no change ,price change 
+

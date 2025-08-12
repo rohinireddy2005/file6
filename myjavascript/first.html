@@ -1,0 +1,27 @@
+<!--about docuet elemntbyid-->
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>What Can JavaScript Do?</h2>
+
+<p id="demo">JavaScript can change HTML content.</p>
+
+<button type="button" onclick='document.getElementById("demo").innerHTML = "Hello JavaScript!"'>Click Me!</button>
+<button type="button" onclick="document.getElementById('demo').innerHTML = 'my first java script!'">Click Me!</button>
+<!--for image-->
+<h3> JavaScript changes the value of the src (source) attribute of an <img> tag</h3>
+<!--<button onclick="document.getElementById('myImage').src='pic_bulbon.gif'">Turn on the light</button>
+
+<img id="myImage" src="pic_bulboff.gif" style="width:100px">
+
+<button onclick="document.getElementById('myImage').src='pic_bulboff.gif'">Turn off the light</button>-->
+<!--in above iamge -->
+<h3>JavaScript Can Change HTML Styles (CSS)</h3>
+<button type="button" onclick="document.getElementById('demo').style.fontSize='35px'">Click Me!</button>
+<h3>JavaScript Can Hide HTML Elements by display:none</h3>
+<button type="button" onclick="document.getElementById('demo').style.display='none'">Click Me!</button>
+<h3>Showing hidden HTML elements can also be done by changing the display style :block</h3>
+<button type="button" onclick="document.getElementById('demo').style.display='block'">Click Me!</button>
+</body>
+</html>
